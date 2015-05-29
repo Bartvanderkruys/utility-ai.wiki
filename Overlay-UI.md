@@ -1,6 +1,6 @@
 The Overlay UI is a run-time analysis tools provide information about the decision making process of every agent in the system during run-time. The tool is divided into four panels with an extra panel that is docked to the property and action panels. This page explains the functionality of each panel.
 
-## Agent Panel
+### Agent Panel
 The agent panel displays each agent in the system. Clicking on an agent UI element selects the agent. When an agent is selected, all properties, considerations and events are displayed in the overlay UI. If a character indicator prefab is placed on the agent's game object, it will be displayed in the game world. Clicking the pause icon pauses the agent. Clicking it again unpauses the agent.
 
 ### Event Panel
